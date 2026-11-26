@@ -38,6 +38,7 @@ React · Vite · JavaScript · Tailwind CSS · React Router · Leaflet · Motion
 
 ## 🚀 Ejecución local
 ```bash
+cd neoSphere
 npm install
 npm run dev
 ```
